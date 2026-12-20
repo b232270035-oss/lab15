@@ -70,6 +70,11 @@ class CalculatorTest {
     }
 
     @Test
+    void percentOfNegativeValuePreservesSign() {
+        assertEquals(-12.5, calc.percentOf(-1, 8), 1e-9);
+    }
+
+    @Test
     void percentOfZeroBaseReturnsZero() {
         assertEquals(0.0, calc.percentOf(7, 0), 1e-9);
     }
