@@ -1,7 +1,6 @@
 # Лаборатори 15 · Git workflow, PR review ба CI
 
 **Д. Дэлгэрмаа · B232270035**
-F.CSA313 — Программ хангамжийн чанарын баталгаа ба тест
 
 ## Ажлын орчин
 
@@ -18,11 +17,20 @@ OS name: "linux", version: "6.12.118+deb13-amd64", arch: "amd64", family: "unix"
 
 [Хувилбарын эх лог](results/versions.txt) · Локал JDK 21 дээр Maven Java 17 хувилбарт зориулж хөрвүүлсэн. GitHub Actions-ийн тохиргоонд Temurin 17 заасан.
 
-## 1. Локал репо ба main
+## 1. GitHub репо ба main салбар
 
-Энэ тайланд зөвхөн локал үр дүнг оруулав. `main` нь starter хувилбар дээр үлдсэн. Салбаруудын дараалал нь `main` → `feature/multiply-divide` → `feature/percent` → `review/local-report`. Сүүлийн салбарт бүх код, тест, тайлан бий.
+[Репо](https://github.com/b232270035-oss/lab15) · [GitHub Actions](https://github.com/b232270035-oss/lab15/actions) · [Pull requests](https://github.com/b232270035-oss/lab15/pulls)
 
-GitHub дээр шаардагдах дүрмүүд нь main руу PR-аар өөрчлөлт оруулах, build шалгалтыг заавал тэнцүүлэх, салбарыг main-тай шинэчилсэн байх, force push хориглох, bypass жагсаалтыг хоосон байлгах юм. Хосоор ажиллавал нэг зөвшөөрөл, ганцаарчилсан хувилбарт тэг зөвшөөрөл шаардана. Эдгээрийг GitHub дээр тохируулаагүй. Шууд push туршаагүй тул татгалзлын лог байхгүй. PR, inline review, merge болон Actions-ийн түүх үүсээгүй.
+Дөрвөн салбарыг GitHub руу push хийсэн. 2026-12-20-ны 19:46-д `main` дээрх starter коммитын шалгалт ногоон харагдсан.
+
+| Салбар | Агуулга |
+|---|---|
+| [main](https://github.com/b232270035-oss/lab15/tree/main) | Starter төсөл ба CI тохиргоо |
+| [feature/multiply-divide](https://github.com/b232270035-oss/lab15/tree/feature/multiply-divide) | Үржүүлэх, хуваах үйлдэл ба 10 тест |
+| [feature/percent](https://github.com/b232270035-oss/lab15/tree/feature/percent) | Хувь тооцох үйлдэл, гурван шатны лог ба 13 тест |
+| [review/local-report](https://github.com/b232270035-oss/lab15/tree/review/local-report) | AI шалгалтын дараах 14 тест ба тайлан |
+
+GitHub дээр шаардагдах дүрмүүд нь main руу PR-аар өөрчлөлт оруулах, build шалгалтыг заавал тэнцүүлэх, салбарыг main-тай шинэчилсэн байх, force push хориглох, bypass жагсаалтыг хоосон байлгах юм. Хосоор ажиллавал нэг зөвшөөрөл, ганцаарчилсан хувилбарт тэг зөвшөөрөл шаардана. Тайланд хамгаалалтын тохиргоо, шууд push татгалзсан лог, PR бүрийн Checks, хүний review болон merge-ийн нотолгоо хараахан ороогүй.
 
 [Starter шалгалтаар](results/mvn-verify-start.txt) дөрвөн тест тэнцэж, Checkstyle зөрчил илрээгүй.
 
