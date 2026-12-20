@@ -61,7 +61,15 @@ class CalculatorTest {
 
     @Test
     void divideByZeroThrows() {
-        assertThrows(IllegalArgumentException.class, () -> calc.divide(8, 0));
+        IllegalArgumentException error = assertThrows(
+                IllegalArgumentException.class, () -> calc.divide(8, 0));
+        assertEquals("0-д хуваах боломжгүй", error.getMessage());
+    }
+
+    @Test
+    void divideByNeighborsOfZero() {
+        assertEquals(-8, calc.divide(8, -1));
+        assertEquals(8, calc.divide(8, 1));
     }
 
     @Test
