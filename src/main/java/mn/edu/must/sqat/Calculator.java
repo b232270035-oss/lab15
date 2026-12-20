@@ -28,4 +28,16 @@ public final class Calculator {
         }
         return a / b;
     }
+
+    /**
+     * a нь b-ийн хэдэн хувь болохыг тооцно.
+     * Суурь b тэг үед хувь тодорхойгүй тул даалгаврын дагуу 0 буцаана.
+     * Харин {@link #divide(int, int)} энэ үед IllegalArgumentException шиднэ.
+     */
+    public double percentOf(int a, int b) {
+        if (b == 0) {
+            return 0;
+        }
+        return a * 100.0 / b;
+    }
 }
